@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>65 Meses Juntos 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom, #fbeff5, #fdf6f9);
+        color: #444;
+        text-align: center;
+    }
+
+    header {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 2.5em;
+        color: #c48cb3;
+    }
+
+    p {
+        font-size: 1.2em;
+    }
+
+    .card {
+        background: white;
+        margin: 30px auto;
+        padding: 25px;
+        width: 80%;
+        max-width: 500px;
+        border-radius: 20px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .heart {
+        font-size: 40px;
+        color: #f4a6c1;
+        animation: latido 1.2s infinite;
+    }
+
+    @keyframes latido {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    button {
+        background: #e9c6d8;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #dbaac4;
+    }
+
+    #mensaje {
+        margin-top: 20px;
+        font-style: italic;
+        display: none;
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 20px;
+        font-size: 0.9em;
+        color: #888;
+    }
+
+    /* GALERÍA */
+    .galeria {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .galeria img {
+        width: 45%;
+        max-width: 200px;
+        border-radius: 15px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .galeria img:hover {
+        transform: scale(1.05);
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💖 65 Meses Juntos Patas Lindas 💖</h1>
+    <p>Un amor que sigue creciendo cada día</p>
+</header>
+
+<div class="card">
+    <div class="heart">❤</div>
+    <h2>Para vos, mi amor</h2>
+    <p>
+        Hoy celebramos 65 meses juntos... y cada uno ha sido especial.  
+        Gracias por estar conmigo, por tu amor, tu paciencia y cada momento hermoso que hemos vivido.
+    </p>
+
+    <button onclick="mostrarMensaje()">Haz clic aquí 💌</button>
+
+    <p id="mensaje">
+        Eres la mejor parte de mi vida.  
+        Y si volviera a elegir… te elegiría mil veces más 💖
+    </p>
+</div>
+
+<!-- GALERÍA DE FOTOS -->
+<div class="card">
+    <h2>📸 Nosotros 💖</h2>
+    <div class="galeria">
+        <img src="imagen_1.jpeg" alt="Nosotros 1">
+        <img src="imagen_2.jpeg" alt="Nosotros 2">
+    </div>
+</div>
+
+<div class="card">
+    <h2>✨ Nuestro tiempo juntos ✨</h2>
+    <p id="contador"></p>
+</div>
+
+<footer>
+    Hecho con mucho amor de: Tu nariz bonita 💕
+</footer>
+
+<script>
+    function mostrarMensaje() {
+        document.getElementById("mensaje").style.display = "block";
+    }
+
+    // Fecha de inicio
+    const inicio = new Date("2020-11-13");
+    const hoy = new Date();
+
+    const diferencia = hoy - inicio;
+    const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+
+    document.getElementById("contador").innerText = 
+        "Llevamos aproximadamente " + dias + " días juntos 💕";
+</script>
+
+</body>
+</html>
